@@ -1,5 +1,4 @@
 <?php
-
 session_start();
 
 // membatasi halaman sebelum login
