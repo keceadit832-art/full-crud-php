@@ -133,24 +133,25 @@ $awalData       = ($jumlahDataPerhalaman * $halamanAktif) - $jumlahDataPerhalama
         </div>
         <!-- /.row -->
        <!-- Main content -->
-    <section class="content">
-      <div class="container-fluid">
         <div class="row">
           <div class="col-12">
             <div class="card">
               <div class="card-header">
-                
+                <div class='container mt-3'>
+              <h1>
+                  <i class="bi bi-list-ul"></i> Data Barang
+              </h1>
               </div>
               <!-- /.card-header -->
               <div class="card-body">
                 <a href="tambah-barang.php" class="btn btn-primary btn-sm mb-1"><i class="fas fa-plus"></i>Tambah</a>
 
-                <button type="button" class="btn btn-success btn-sm mb-2" data-toggle="modal"
-                data-target="#modalFilter">
-                  <i class="fas fa-search">Filter Data</i>
+                <button type="button" class="btn btn-success btn-sm mb-2"
+              data-toggle="modal" data-target="#modalFilter">
+              <i class="fas fa-search"></i> Filter Data
                 </button>
 
-                <table class="table table-danger table-striped">
+                <table class="table table-striped table-bordered mt-3">
                   <thead>
                     <tr>
                         <th>No</th>
@@ -261,4 +262,3 @@ $awalData       = ($jumlahDataPerhalaman * $halamanAktif) - $jumlahDataPerhalama
 
 
   <?php include 'layout/footer.php'; ?>
-  
