@@ -1,0 +1,27 @@
+# Ignore vendor folder (Composer dependencies)
+vendor/
+
+# Ignore environment configuration files
+.env
+.env.*
+
+# Ignore log files
+*.log
+
+# Ignore cache and temporary files
+*.cache
+*.tmp
+*.bak
+*.swp
+
+# Ignore IDE/editor settings
+.vscode/
+.idea/
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore composer lock if tidak ingin dikunci
+# (biasanya tetap di-commit, jadi baris ini opsional)
+# composer.lock
